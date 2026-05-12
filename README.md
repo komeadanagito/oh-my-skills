@@ -1,5 +1,7 @@
 # oh-my-skills
 
+[中文文档](README_CN.md)
+
 A curated collection of reusable skills for AI coding assistants.
 
 Skills are structured instruction sets that guide AI assistants to follow specific workflows, standards, and guardrails. They work across platforms that support skill-based prompting (Claude Code, OpenAI custom instructions, etc.).
