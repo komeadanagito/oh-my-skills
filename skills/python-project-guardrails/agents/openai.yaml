@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Project Guardrails"
+  short_description: "Guardrails for Python project builds"
+  default_prompt: "Use $python-project-guardrails to build or modify a Python project under strict dependency, configuration, contract, logging, and production-readiness rules."
