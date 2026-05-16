@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目周报"
+  short_description: "基于近一周Git更新生成业务维度周报"
+  default_prompt: "Use $weekly-report to summarize this project week from recent Git activity in a business-oriented weekly report."

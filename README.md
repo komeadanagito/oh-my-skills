@@ -23,6 +23,7 @@ Use the `agents/*.yaml` file inside each skill as a starting point for system pr
 | Skill | Description |
 |-------|-------------|
 | [python-project-guardrails](skills/python-project-guardrails/) | Enforces strict Python project standards: uv-only deps, .env config, typed contracts, structured logging, async I/O, retries, and production-readiness checks. |
+| [weekly-report](skills/weekly-report/) | Generates a business-oriented project weekly report from recent Git activity. Converts commit history into product progress, delivery status, and retrospective — no code details exposed. |
 
 ## Skill Structure
 
@@ -30,7 +31,8 @@ Use the `agents/*.yaml` file inside each skill as a starting point for system pr
 skills/<skill-name>/
 ├── SKILL.md            # Entry point — when/how to use, core rules, checklist
 ├── agents/             # Platform-specific adapter configs (OpenAI, etc.)
-└── references/         # Detailed reference docs linked from SKILL.md
+├── references/         # Detailed reference docs linked from SKILL.md
+└── scripts/            # Helper scripts (optional)
 ```
 
 ## Contributing

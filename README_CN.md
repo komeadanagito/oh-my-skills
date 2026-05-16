@@ -21,6 +21,7 @@ Skills 是结构化的指令集，用于引导 AI 助手遵循特定的工作流
 | Skill | 说明 |
 |-------|------|
 | [python-project-guardrails](skills/python-project-guardrails/) | 强制执行 Python 项目规范：uv 依赖管理、.env 配置、类型化契约、结构化日志、异步 I/O、重试机制、生产就绪检查。 |
+| [weekly-report](skills/weekly-report/) | 基于近一周 Git 活动生成业务维度项目周报。将提交记录转化为产品进展、交付状态和复盘总结，不暴露代码细节。 |
 
 ## Skill 目录结构
 
@@ -28,7 +29,8 @@ Skills 是结构化的指令集，用于引导 AI 助手遵循特定的工作流
 skills/<skill-name>/
 ├── SKILL.md            # 入口 — 使用场景、核心规则、检查清单
 ├── agents/             # 平台适配配置（OpenAI 等）
-└── references/         # SKILL.md 引用的详细参考文档
+├── references/         # SKILL.md 引用的详细参考文档
+└── scripts/            # 辅助脚本（可选）
 ```
 
 ## 贡献指南
