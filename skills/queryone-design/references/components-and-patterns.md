@@ -1,44 +1,8 @@
-# QueryOne Component & Interaction Patterns
+# QueryOne Component & Surface Patterns
 
-## 1. Editorial Brand Wordmark (`.q-wordmark`)
+> For Brand Wordmark (+ trailing frosted pill badge), Sidebar collapse/pill physics, and Top Navbar / Glass Tabs / Theme Dock / Account Menu logic, see [navigation-and-layout.md](./navigation-and-layout.md).
 
-Text stays selectable; no decorative icon next to the wordmark.
-
-```html
-<span class="q-wordmark" aria-label="QueryOne api">
-  <span class="q-wordmark__signature">QueryOne</span>
-  <span class="q-wordmark__suffix">api</span>
-</span>
-```
-
-```css
-.q-wordmark {
-  display: inline-flex;
-  align-items: baseline;
-  color: inherit;
-  white-space: nowrap;
-  line-height: 1.15;
-}
-.q-wordmark__signature {
-  font-family: Georgia, 'Times New Roman', 'Noto Serif SC', serif;
-  font-size: var(--wordmark-size, 29px);
-  font-style: italic;
-  font-weight: 700;
-  letter-spacing: -0.075em;
-}
-.q-wordmark__suffix {
-  margin-left: 8px;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: calc(var(--wordmark-size, 29px) * 0.58);
-  font-style: italic;
-  font-weight: 700;
-  letter-spacing: -0.055em;
-}
-```
-
-Favicon mark: `32x32` rounded square (`rx="8"`, fill `#141923`) with centered white italic Georgia `Q`.
-
-## 2. Buttons & Inputs
+## 1. Buttons & Inputs
 
 - **Primary Button**: Pill (`border-radius: 9999px`), `padding: 10px 16px`, `font-size: 14px`, `font-weight: 600`, `active:scale(0.97)`.
   - Light: `#252d39` (hover `#384354`), `#fff` text, no shadow.
