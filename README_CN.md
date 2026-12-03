@@ -21,6 +21,7 @@ Skills 是结构化的指令集，用于引导 AI 助手遵循特定的工作流
 | Skill | 说明 |
 |-------|------|
 | [python-project-guardrails](skills/python-project-guardrails/) | 强制执行 Python 项目规范：uv 依赖管理、.env 配置、类型化契约、结构化日志、异步 I/O、重试机制、生产就绪检查。 |
+| [queryone-design](skills/queryone-design/) | QueryOne 设计系统（克制中性底面 + 局部液态玻璃）：浅色纸白/炭黑与深色黑曜石/蓝宝石双主题 Token、斜体衬线字标、大曲率圆角、悬浮毛玻璃菜单与弹簧动效规范。 |
 | [weekly-report](skills/weekly-report/) | 基于近一周 Git 活动生成业务维度项目周报。将提交记录转化为产品进展、交付状态和复盘总结，不暴露代码细节。 |
 
 ## Skill 目录结构

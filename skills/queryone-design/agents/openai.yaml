@@ -1,0 +1,4 @@
+interface:
+  display_name: "QueryOne Design"
+  short_description: "Quiet neutral surfaces + selective liquid glass UI system"
+  default_prompt: "Use $queryone-design to design, build, or restyle pages, dashboards, modals, menus, or auth flows following QueryOne's quiet neutral surfaces and selective liquid glass design system."
